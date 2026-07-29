@@ -1,0 +1,340 @@
+0,1,2,3,4,5,6,7,8,9
+418,"January 4, 2025 01:27 [ 28 ]",F9 B5 B1073 ‑ 20,"Cape Canaveral , SLC ‑ 40",Thuraya 4-NGS,"5,000 kg (11,000 lb)",GTO,Thuraya,Success,Success ( ASOG )
+419,"January 6, 2025 20:43 [ 31 ]",F9 B5 B1077 ‑ 17,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6 ‑ 71,"~ 17,500 kg (38,600 lb)",LEO,SpaceX,Success,Success ( JRTI )
+420,"January 8, 2025 15:27 [ 32 ]",F9 B5 B1086 ‑ 3,"Kennedy , LC ‑ 39A",Starlink : Group 12-11 (21 satellites),"~ 16,500 kg (36,400 lb)",LEO,SpaceX,Success,Success ( ASOG )
+421,"January 10, 2025 03:53 [ 33 ]",F9 B5 B1071 ‑ 22,"Vandenberg , SLC ‑ 4E",NROL-153 (22 Starshield satellites) [ 34 ],Unknown,LEO,NRO,Success,Success ( OCISLY )
+422,"January 10, 2025 19:11 [ 35 ]",F9 B5 B1067 ‑ 25,"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-12 (21 satellites),"~ 16,500 kg (36,400 lb)",LEO,SpaceX,Success,Success ( JRTI )
+423,"January 13, 2025 16:47 [ 36 ]",F9 B5 B1080 ‑ 15,"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-4 (21 satellites),"~ 16,500 kg (36,400 lb)",LEO,SpaceX,Success,Success ( ASOG )
+424,"January 14, 2025 19:09 [ 37 ]",F9 B5 B1088 ‑ 2,"Vandenberg , SLC ‑ 4E",Transporter-12 (131 payload smallsat rideshare),"2,000 kg (4,400 lb)",SSO,Various,Success,Success ( LZ ‑ 4 )
+425,"January 15, 2025 06:11 [ 38 ]",F9 B5 B1085 ‑ 5,"Kennedy , LC ‑ 39A",Blue Ghost Mission 1,"2,517 kg (5,549 lb)",TLI,Firefly Aerospace & NASA ( CLPS ),Success,Success ( JRTI )
+426,"January 21, 2025 05:24 [ 44 ]",F9 B5 B1083 ‑ 8,"Kennedy , LC ‑ 39A",Starlink : Group 13-1 (21 satellites) + 2 Starshield satellites,"~ 15,300 kg (33,700 lb) (Starlink)",LEO,SpaceX,Success,Success ( ASOG )
+427,"January 21, 2025 15:45 [ 46 ]",F9 B5 B1082 ‑ 10,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-8 (27 satellites),"~ 15,500 kg (34,200 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+428,"January 24, 2025 14:07 [ 47 ]",F9 B5 B1063 ‑ 23,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-6 (23 satellites),"~ 17,100 kg (37,700 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+429,"January 27, 2025 22:05 [ 48 ]",F9 B5 B1076 ‑ 20,"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-7 (21 satellites),"~ 16,500 kg (36,400 lb)",LEO,SpaceX,Success,Success ( ASOG )
+430,"January 30, 2025 01:34 [ 49 ]",F9 B5 B1073 ‑ 21,"Kennedy , LC ‑ 39A",Spainsat NG I,"6,100 kg (13,400 lb) [ 50 ]",GTO,Hisdesat,Success,No attempt
+431,"February 1, 2025 23:02 [ 52 ]",F9 B5 B1075 ‑ 17,"Vandenberg , SLC-4E",Starlink : Group 11-4,"~ 16,700 kg (36,800 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+432,"February 4, 2025 10:15 [ 56 ]",F9 B5 B1069 ‑ 21,"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-3 (21 satellites),"~ 16,500 kg (36,400 lb)",LEO,SpaceX,Success,Success ( JRTI )
+433,"February 4, 2025 23:13 [ 57 ]",F9 B5 B1086 ‑ 4,"Kennedy , LC ‑ 39A",WorldView Legion 5 & 6 (2 satellites),"1,500 kg (3,300 lb)",LEO,Maxar Technologies,Success,Success ( LZ ‑ 1 )
+434,"February 8, 2025 19:18 [ 61 ]",F9 B5 B1078 ‑ 17,"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-9 (21 satellites),"~ 16,500 kg (36,400 lb)",LEO,SpaceX,Success,Success ( ASOG )
+435,"February 11, 2025 02:09 [ 62 ]",F9 B5 B1071 ‑ 23,"Vandenberg , SLC-4E",Starlink : Group 11-10,"~ 17,100 kg (37,700 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+436,"February 11, 2025 18:53 [ 63 ]",F9 B5 B1077 ‑ 18,"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-18 (21 satellites),"~ 16,500 kg (36,400 lb)",LEO,SpaceX,Success,Success ( JRTI )
+437,"February 15, 2025 06:14",F9 B5 B1067 ‑ 26,"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-8,"~ 16,500 kg (36,400 lb)",LEO,SpaceX,Success,Success ( ASOG )
+438,"February 18, 2025 23:21 [ 64 ]",F9 B5 B1080 ‑ 16,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-12 (23 satellites),"~ 17,100 kg (37,700 lb)",LEO,SpaceX,Success,Success ( JRTI )
+439,"February 21, 2025 15:19",F9 B5 B1076 ‑ 21,"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-14 (23 satellites),"~ 17,100 kg (37,700 lb)",LEO,SpaceX,Success,Success ( ASOG )
+440,"February 23, 2025 01:38",F9 B5 B1082 ‑ 11,"Vandenberg , SLC ‑ 4E",Starlink : Group 15-1 (22 satellites),"~ 16,800 kg (37,000 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+441,"February 27, 2025 00:16 [ 65 ]",F9 B5 B1083 ‑ 9,"Kennedy , LC ‑ 39A [ 66 ]","IM-2 Nova-C ""Athena"" lunar lander Lunar Trailblazer Brokkr-2 Odin [ 67 ] Chimera-1 TBD",Unknown,TLI,NASA ( CLPS ) Intuitive Machines AstroForge Epic Aerospace TBD,Success,Success ( ASOG )
+442,"February 27, 2025 03:34",F9 B5 B1092 ‑ 1 [ 70 ],"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-13 (21 satellites),"~ 16,500 kg (36,400 lb)",LEO,SpaceX,Success,Success ( JRTI )
+443,"March 3, 2025 02:24 [ 72 ]",F9 B5 B1086 ‑ 5,"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-20 (21 satellites),"~ 16,500 kg (36,400 lb)",LEO,SpaceX,Success,Failure ( JRTI )
+444,"March 12, 2025 03:10 [ 75 ]",F9 B5 B1088 ‑ 3,"Vandenberg , SLC ‑ 4E",SPHEREx PUNCH [ 76 ],"758 kg (1,671 lb)",SSO,NASA,Success,Success ( LZ ‑ 4 )
+445,"March 13, 2025 02:35 [ 77 ]",F9 B5 B1069 ‑ 22,"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-21,"~ 16,500 kg (36,400 lb)",LEO,SpaceX,Success,Success ( ASOG )
+446,"March 14, 2025 23:03 [ 78 ]",F9 B5 B1090 ‑ 2,"Kennedy , LC ‑ 39A",Crew-10 ( Crew Dragon C210-4 Endurance ),"~ 13,000 kg (29,000 lb)",LEO ( ISS ),NASA ( CCP ),Success,Success ( LZ ‑ 1 )
+447,"March 15, 2025 06:43 [ 79 ]",F9 B5 B1081 ‑ 13,"Vandenberg , SLC ‑ 4E",Transporter-13 (74 payload smallsat rideshare) [ 80 ],Unknown [ l ],SSO,Various,Success,Success ( LZ ‑ 4 )
+448,"March 15, 2025 11:35 [ 81 ]",F9 B5 B1078 ‑ 18,"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-16,"~ 17,100 kg (37,700 lb)",LEO,SpaceX,Success,Success ( JRTI )
+449,"March 18, 2025 19:57 [ 82 ]",F9 B5 B1077 ‑ 19,"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-25,"~ 17,100 kg (37,700 lb)",LEO,SpaceX,Success,Success ( ASOG )
+450,"March 21, 2025 06:49 [ 83 ]",F9 B5 B1088 ‑ 4,"Vandenberg , SLC ‑ 4E",NROL-57 (~11 Starshield satellites),Unknown,LEO,NRO,Success,Success ( LZ ‑ 4 )
+451,"March 24, 2025 17:48 [ 84 ]",F9 B5 B1092 ‑ 2,"Cape Canaveral , SLC ‑ 40",NROL-69,Unknown,LEO,USSF,Success,Success ( LZ ‑ 1 )
+452,"March 26, 2025 22:11 [ 86 ]",F9 B5 B1063 ‑ 24,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-7,"~ 15,500 kg (34,200 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+453,"March 31, 2025 19:52 [ 87 ]",F9 B5 B1080 ‑ 17,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-80,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( JRTI )
+454,"April 1, 2025 01:46 [ 88 ]",F9 B5 B1085 ‑ 6,"Kennedy , LC ‑ 39A",Fram2 ( Crew Dragon C207-4 Resilience ),"~ 13,000 kg (29,000 lb)",Polar ( Retrograde ),Chun Wang,Success,Success ( ASOG )
+455,"April 4, 2025 01:02 [ 91 ]",F9 B5 B1088 ‑ 5,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-13,"~ 15,500 kg (34,200 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+456,"April 6, 2025 03:07 [ 92 ]",F9 B5 B1078 ‑ 19,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-72,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( JRTI )
+457,"April 7, 2025 23:06 [ 93 ]",F9 B5 B1093 ‑ 1,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-11,"~ 15,500 kg (34,200 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+458,"April 12, 2025 12:25 [ 94 ]",F9 B5 B1071 ‑ 24,"Vandenberg , SLC ‑ 4E",NROL-192 (22 Starshield satellites),Unknown,LEO,NRO,Success,Success ( OCISLY )
+459,"April 13, 2025 00:53 [ 95 ]",F9 B5 B1083 ‑ 10,"Kennedy , LC ‑ 39A",Starlink : Group 12-17,"~ 16,500 kg (36,400 lb)",LEO,SpaceX,Success,Success ( ASOG )
+460,"April 14, 2025 04:00 [ 96 ]",F9 B5 B1067 ‑ 27,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-73,"~ 15,500 kg (34,200 lb)",LEO,SpaceX,Success,Success ( JRTI )
+461,"April 20, 2025 12:29 [ 97 ]",F9 B5 B1082 ‑ 12,"Vandenberg , SLC ‑ 4E",NROL-145 (22 Starshield satellites),Unknown,LEO,NRO,Success,Success ( OCISLY )
+462,"April 21, 2025 08:15 [ 98 ]",F9 B5 B1092 ‑ 3,"Kennedy , LC ‑ 39A",SpaceX CRS-32 ( Cargo Dragon C209-5 ),"3,021 kg (6,660 lb)",LEO ( ISS ),NASA ( CRS ),Success,Success ( LZ ‑ 1 )
+463,"April 22, 2025 00:48 [ 100 ]",F9 B5 B1090 ‑ 3,"Cape Canaveral , SLC ‑ 40","Bandwagon-3 (425Sat-3, [ 101 ] Tomorrow-S7, PHOENIX)",Unknown [ l ],LEO,Republic of Korea Armed Forces Tomorrow.io Atmos Space Cargo,Success,Success ( LZ ‑ 2 )
+464,"April 25, 2025 01:52 [ 102 ]",F9 B5 B1069 ‑ 23,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-74,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( ASOG )
+465,"April 28, 2025 02:09 [ 103 ]",F9 B5 B1077 ‑ 20,"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-23,"~ 17,100 kg (37,700 lb)",LEO,SpaceX,Success,Success ( JRTI )
+466,"April 28, 2025 20:42 [ 104 ]",F9 B5 B1063 ‑ 25,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-9,"~ 15,500 kg (34,200 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+467,"April 29, 2025 02:34 [ 105 ]",F9 B5 B1094 ‑ 1,"Kennedy , LC ‑ 39A",Starlink : Group 12-10,"~ 17,100 kg (37,700 lb)",LEO,SpaceX,Success,Success ( ASOG )
+468,"May 2, 2025 01:51 [ 106 ]",F9 B5 B1080 ‑ 18,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-75,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( JRTI )
+469,"May 4, 2025 08:54 [ 107 ]",F9 B5 B1078 ‑ 20,"Kennedy , LC ‑ 39A",Starlink : Group 6-84,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+470,"May 7, 2025 01:17 [ 108 ]",F9 B5 B1085 ‑ 7,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-93,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( JRTI )
+471,"May 10, 2025 00:19 [ 109 ]",F9 B5 B1081 ‑ 14,"Vandenberg , SLC ‑ 4E",Starlink : Group 15-3,"~ 14,950 kg (32,960 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+472,"May 10, 2025 06:28 [ 110 ]",F9 B5 B1083 ‑ 11,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-91,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( ASOG )
+473,"May 13, 2025 01:15 [ 112 ]",F9 B5 B1088 ‑ 6,"Vandenberg , SLC ‑ 4E",Starlink : Group 15-4,"~ 14,950 kg (32,960 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+474,"May 13, 2025 05:02 [ 113 ]",F9 B5 B1067 ‑ 28,"Kennedy , LC ‑ 39A",Starlink : Group 6-83,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( JRTI )
+475,"May 14, 2025 16:38 [ 114 ]",F9 B5 B1090 ‑ 4,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-67,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( ASOG )
+476,"May 16, 2025 13:43 [ 115 ]",F9 B5 B1093 ‑ 2,"Vandenberg , SLC ‑ 4E",Starlink : Group 15-5,"~ 14,950 kg (32,960 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+477,"May 21, 2025 03:19 [ 116 ]",F9 B5 B1095 ‑ 1,"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-15,"~ 17,100 kg (37,700 lb)",LEO,SpaceX,Success,Success ( JRTI )
+478,"May 23, 2025 22:32 [ 117 ]",F9 B5 B1075 ‑ 18,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-16,"~ 15,500 kg (34,200 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+479,"May 24, 2025 17:19 [ 118 ]",F9 B5 B1069 ‑ 24,"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-22,"~ 17,100 kg (37,700 lb)",LEO,SpaceX,Success,Success ( ASOG )
+480,"May 27, 2025 16:57 [ 119 ]",F9 B5 B1082 ‑ 13,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-1,"~ 17,500 kg (38,600 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+481,"May 28, 2025 13:30 [ 120 ]",F9 B5 B1080 ‑ 19,"Kennedy , LC ‑ 39A",Starlink : Group 10-32,"~ 15,500 kg (34,200 lb)",LEO,SpaceX,Success,Success ( JRTI )
+482,"May 30, 2025 17:37 [ 121 ]",F9 B5 B1092 ‑ 4,"Cape Canaveral , SLC ‑ 40",GPS III -8,"4,350 kg (9,590 lb)",MEO,USSF,Success,Success ( ASOG )
+483,"May 31, 2025 20:10 [ 122 ]",F9 B5 B1071 ‑ 25,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-18,"~ 15,500 kg (34,200 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+484,"June 3, 2025 04:43 [ 123 ]",F9 B5 B1077 ‑ 21,"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-19,"~ 17,100 kg (37,700 lb)",LEO,SpaceX,Success,Success ( JRTI )
+485,"June 4, 2025 23:40 [ 125 ]",F9 B5 B1063 ‑ 26,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-22,"~ 15,500 kg (34,200 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+486,"June 7, 2025 04:54 [ 126 ]",F9 B5 B1085 ‑ 8,"Cape Canaveral , SLC ‑ 40",SXM-10,"6,400 kg (14,100 lb)",GTO,SiriusXM,Success,Success ( ASOG )
+487,"June 8, 2025 14:20 [ 127 ]",F9 B5 B1088 ‑ 7,"Vandenberg , SLC ‑ 4E",Starlink : Group 15-8,"~ 14,950 kg (32,960 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+488,"June 10, 2025 13:05 [ 128 ]",F9 B5 B1083 ‑ 12,"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-24,"~ 17,100 kg (37,700 lb)",LEO,SpaceX,Success,Success ( JRTI )
+489,"June 13, 2025 01:54 [ 129 ]",F9 B5 B1081 ‑ 15,"Vandenberg , SLC ‑ 4E",Starlink : Group 15-6,"~ 14,950 kg (32,960 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+490,"June 13, 2025 15:29 [ 130 ]",F9 B5 B1078 ‑ 21,"Cape Canaveral , SLC ‑ 40",Starlink : Group 12-26,"~ 17,100 kg (37,700 lb)",LEO,SpaceX,Success,Success ( ASOG )
+491,"June 17, 2025 03:36 [ 131 ]",F9 B5 B1093 ‑ 3,"Vandenberg , SLC ‑ 4E",Starlink : Group 15-9,"~ 14,950 kg (32,960 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+492,"June 18, 2025 05:55 [ 132 ]",F9 B5 B1090 ‑ 5,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-18,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( JRTI )
+493,"June 23, 2025 05:58 [ 133 ]",F9 B5 B1069 ‑ 25,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-23,"~ 15,500 kg (34,200 lb)",LEO,SpaceX,Success,Success ( ASOG )
+494,"June 23, 2025 21:25 [ 134 ]",F9 B5 B1071 ‑ 26,"Vandenberg , SLC ‑ 4E",Transporter-14 (70 payloads smallsat rideshare) [ 80 ],Unknown [ l ],SSO,Various,Success,Success ( OCISLY )
+495,"June 25, 2025 06:31 [ 135 ]",F9 B5 B1094 ‑ 2,"Kennedy , LC ‑ 39A",Axiom Mission 4 ( Crew Dragon C213-1 Grace ),"~ 13,000 kg (29,000 lb)",LEO ( ISS ),Axiom Space,Success,Success ( LZ ‑ 1 )
+496,"June 25, 2025 19:54 [ 137 ]",F9 B5 B1080 ‑ 20,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-16,"~ 15,500 kg (34,200 lb)",LEO,SpaceX,Success,Success ( JRTI )
+497,"June 28, 2025 04:26 [ 138 ]",F9 B5 B1092 ‑ 5,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-34,"~ 15,500 kg (34,200 lb)",LEO,SpaceX,Success,Success ( ASOG )
+498,"June 28, 2025 17:13 [ 138 ]",F9 B5 B1088 ‑ 8,"Vandenberg , SLC ‑ 4E",Starlink : Group 15-7,"~ 14,950 kg (32,960 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+499,"July 1, 2025 21:04 [ 139 ]",F9 B5 B1085 ‑ 9,"Kennedy , LC ‑ 39A",MTG-S1 / Sentinel-4A [ 140 ],"3,800 kg (8,400 lb)",GTO,EUMETSAT,Success,Success ( JRTI )
+500,"July 2, 2025 06:28 [ 141 ]",F9 B5 B1067 ‑ 29,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-25,"~ 15,500 kg (34,200 lb)",LEO,SpaceX,Success,Success ( ASOG )
+501,"July 8, 2025 08:21 [ 142 ]",F9 B5 B1077 ‑ 22,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-28,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( ASOG )
+502,"July 13, 2025 05:04 [ 143 ]",F9 B5 B1083 ‑ 13,"Cape Canaveral , SLC ‑ 40",Dror-1 [ he ],"4,000 kg (8,800 lb)",GTO,IAI,Success,Success ( JRTI )
+503,"July 16, 2025 02:05 [ 146 ]",F9 B5 B1093 ‑ 4,"Vandenberg , SLC ‑ 4E",Starlink : Group 15-2,"~ 14,950 kg (32,960 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+504,"July 16, 2025 06:30 [ 147 ]",F9 B5 B1096 ‑ 1,"Cape Canaveral , SLC ‑ 40",KuiperSat × 24 ( KF-01 ),"~ 14,784 kg (32,593 lb)",LEO,Amazon ( Kuiper Systems ),Success,Success ( ASOG )
+505,"July 19, 2025 03:52 [ 150 ]",F9 B5 B1082 ‑ 14,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-3,"~ 17,500 kg (38,600 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+506,"July 22, 2025 21:12 [ 151 ]",F9 B5 B1090 ‑ 6,"Cape Canaveral , SLC ‑ 40",O3b mPOWER 9 & 10,"3,400 kg (7,500 lb)",MEO,SES,Success,Success ( JRTI )
+507,"July 23, 2025 18:13 [ 152 ]",F9 B5 B1081 ‑ 16,"Vandenberg , SLC ‑ 4E",TRACERS (2 satellites) + 5 rideshares,"~ 920 kg (2,030 lb)",SSO,NASA,Success,Success ( LZ ‑ 4 )
+508,"July 26, 2025 09:01 [ 153 ]",F9 B5 B1078 ‑ 22,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-26,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( ASOG )
+509,"July 27, 2025 04:31 [ 154 ]",F9 B5 B1075 ‑ 19,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-2,"~ 17,500 kg (38,600 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+510,"July 30, 2025 03:37 [ 155 ]",F9 B5 B1069 ‑ 26,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-29,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( JRTI )
+511,"July 31, 2025 18:35 [ 156 ]",F9 B5 B1071 ‑ 27,"Vandenberg , SLC ‑ 4E",Starlink : Group 13-4 + 2 Starshield satellites [ 157 ],"~ 14,060 kg (31,000 lb) (Starlink)",SSO,SpaceX,Success,Success ( OCISLY )
+512,"August 1, 2025 15:43 [ 158 ]",F9 B5 B1094 ‑ 3,"Kennedy , LC ‑ 39A",Crew-11 ( Crew Dragon C206-6 Endeavour ),"~ 13,000 kg (29,000 lb)",LEO ( ISS ),NASA ( CCP ),Success,Success ( LZ ‑ 1 )
+513,"August 4, 2025 07:57 [ 160 ]",F9 B5 B1080 ‑ 21,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-30,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( JRTI )
+514,"August 11, 2025 12:35 [ 161 ]",F9 B5 B1091 ‑ 1,"Cape Canaveral , SLC ‑ 40",KuiperSat × 24 ( KF-02 ),"~ 14,784 kg (32,593 lb)",LEO,Amazon ( Kuiper Systems ),Success,Success ( ASOG )
+515,"August 14, 2025 05:05 [ 163 ]",F9 B5 B1093 ‑ 5,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-4,"~ 17,500 kg (38,600 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+516,"August 14, 2025 12:29 [ 164 ]",F9 B5 B1085 ‑ 10,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-20,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( JRTI )
+517,"August 18, 2025 16:26 [ 166 ]",F9 B5 B1088 ‑ 9,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-5,"~ 17,500 kg (38,600 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+518,"August 22, 2025 03:50 [ 167 ]",F9 B5 B1092 ‑ 6 [ 168 ],"Kennedy , LC ‑ 39A",USSF-36 ( Boeing X-37B OTV-8 ),"~ 4,990 kg (11,000 lb)",LEO,USSF,Success,Success ( LZ ‑ 2 )
+519,"August 22, 2025 17:04 [ 170 ]",F9 B5 B1081 ‑ 17,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-6,"~ 17,500 kg (38,600 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+520,"August 24, 2025 06:45 [ 171 ]",F9 B5 B1090 ‑ 7,"Cape Canaveral , SLC ‑ 40",SpaceX CRS-33 ( Dragon C211-3 ),"2,300 kg (5,100 lb)",LEO ( ISS ),NASA ( CRS ),Success,Success ( ASOG )
+521,"August 26, 2025 18:53 [ 173 ]",F9 B5 B1063 ‑ 27,"Vandenberg , SLC ‑ 4E",NAOS + 7 rideshares [ 174 ],"~ 1,370 kg (3,020 lb)",SSO,Luxembourg Armed Forces & others,Success,Success ( LZ ‑ 4 )
+522,"August 27, 2025 11:10 [ 175 ]",F9 B5 B1095 ‑ 2,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-56,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( JRTI )
+523,"August 28, 2025 08:12 [ 176 ]",F9 B5 B1067 ‑ 30,"Kennedy , LC ‑ 39A",Starlink : Group 10-11,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( ASOG )
+524,"August 30, 2025 04:59 [ 177 ]",F9 B5 B1082 ‑ 15,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-7,"~ 17,500 kg (38,600 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+525,"August 31, 2025 11:49 [ 178 ]",F9 B5 B1077 ‑ 23,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-14,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( JRTI )
+526,"September 3, 2025 03:51 [ 179 ]",F9 B5 B1097 ‑ 1,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-8,"~ 17,500 kg (38,600 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+527,"September 3, 2025 11:56 [ 180 ]",F9 B5 B1083 ‑ 14,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-22,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( ASOG )
+528,"September 5, 2025 12:32 [ 182 ]",F9 B5 B1069 ‑ 27,"Kennedy , LC ‑ 39A",Starlink : Group 10-57,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( JRTI )
+529,"September 6, 2025 18:06 [ 183 ]",F9 B5 B1075 ‑ 20,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-9,"~ 17,500 kg (38,600 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+530,"September 10, 2025 14:12 [ 184 ]",F9 B5 B1093 ‑ 6,"Vandenberg , SLC ‑ 4E",SDA Tranche 1 Transport Layer B (21 satellites),Unknown,Polar LEO,SDA,Success,Success ( OCISLY )
+531,"September 12, 2025 01:56 [ 186 ]",F9 B5 B1078 ‑ 23,"Cape Canaveral , SLC ‑ 40",Nusantara Lima,"~ 7,800 kg (17,200 lb) [ 187 ]",GTO,PT Pasifik Satelit Nusantara,Success,Success ( ASOG )
+532,"September 13, 2025 17:55 [ 189 ]",F9 B5 B1071 ‑ 28,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-10,"~ 17,500 kg (38,600 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+533,"September 14, 2025 22:11 [ 190 ]",F9 B5 B1094 ‑ 4,"Cape Canaveral , SLC ‑ 40","CRS NG-23 (S.S. William ""Willie"" C. McCool)","5,000 kg (11,000 lb)",LEO (ISS),Northrop Grumman (CRS),Success,Success ( LZ ‑ 2 )
+534,"September 18, 2025 09:30 [ 192 ]",F9 B5 B1092 ‑ 7,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-61,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( JRTI )
+535,"September 19, 2025 16:31 [ 193 ]",F9 B5 B1088 ‑ 10,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-12,"~ 17,500 kg (38,600 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+536,"September 21, 2025 10:53 [ 194 ]",F9 B5 B1085 ‑ 11,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-27,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( ASOG )
+537,"September 22, 2025 17:38 [ 195 ]",F9 B5 B1081 ‑ 18,"Vandenberg , SLC ‑ 4E",NROL-48 (8 Starshield satellites),Unknown,LEO,NRO,Success,Success ( LZ ‑ 4 )
+538,"September 24, 2025 11:30 [ 196 ]",F9 B5 B1096 ‑ 2,"Kennedy , LC ‑ 39A",Interstellar Mapping and Acceleration Probe (IMAP) [ 197 ],"1,477 kg (3,256 lb)",Sun–Earth L 1,NASA,Success,Success ( JRTI )
+539,"September 25, 2025 08:39 [ 198 ]",F9 B5 B1080 ‑ 22,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-15,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( ASOG )
+540,"September 26, 2025 04:26 [ 199 ]",F9 B5 B1082 ‑ 16,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-11,"~ 17,500 kg (38,600 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+541,"September 29, 2025 02:04 [ 200 ]",F9 B5 B1063 ‑ 28,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-20,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+542,"October 3, 2025 14:06 [ 201 ]",F9 B5 B1097 ‑ 2,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-39,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+543,"October 7, 2025 06:46 [ 202 ]",F9 B5 B1090 ‑ 8,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-59,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( ASOG )
+544,"October 8, 2025 03:54 [ 203 ]",F9 B5 B1071 ‑ 29,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-17,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+545,"October 14, 2025 01:58 [ 204 ]",F9 B5 B1091 ‑ 2,"Cape Canaveral , SLC ‑ 40",KuiperSat × 24 ( KF-03 ),"~ 14,784 kg (32,593 lb)",LEO,Amazon ( Kuiper Systems ),Success,Success ( ASOG )
+546,"October 15, 2025 23:06 [ 205 ]",F9 B5 B1093 ‑ 7,"Vandenberg , SLC ‑ 4E",SDA Tranche 1 Transport Layer C (21 satellites),Unknown,Polar LEO,SDA,Success,Success ( OCISLY )
+547,"October 16, 2025 09:27 [ 207 ]",F9 B5 B1095 ‑ 3,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-52,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( JRTI )
+548,"October 19, 2025 17:39 [ 208 ]",F9 B5 B1067 ‑ 31,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-17,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( ASOG )
+549,"October 19, 2025 19:24 [ 209 ]",F9 B5 B1088 ‑ 11,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-19,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+550,"October 22, 2025 14:16 [ 210 ]",F9 B5 B1075 ‑ 21,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-5,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+551,"October 24, 2025 01:30 [ 211 ]",F9 B5 B1076 ‑ 22,"Cape Canaveral , SLC ‑ 40",Spainsat NG II,"6,100 kg (13,400 lb)",GTO,Hisdesat,Success,No attempt
+552,"October 25, 2025 14:20 [ 212 ]",F9 B5 B1081 ‑ 19,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-12,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+553,"October 26, 2025 15:00 [ 213 ]",F9 B5 B1077 ‑ 24,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-21,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( ASOG )
+554,"October 28, 2025 00:43 [ 214 ]",F9 B5 B1082 ‑ 17,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-21,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+555,"October 29, 2025 16:35 [ 216 ]",F9 B5 B1083 ‑ 15,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-37,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( JRTI )
+556,"October 31, 2025 20:41 [ 217 ]",F9 B5 B1063 ‑ 29,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-23,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+557,"November 2, 2025 05:09 [ 218 ]",F9 B5 B1091 ‑ 3,"Cape Canaveral , SLC ‑ 40",Bandwagon-4 (18 payloads smallsat rideshare) [ 80 ] [ 219 ],Unknown [ l ],LEO,Various,Success,Success ( LZ ‑ 2 )
+558,"November 6, 2025 01:31 [ 220 ]",F9 B5 B1094 ‑ 5,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-81,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( JRTI )
+559,"November 6, 2025 21:13 [ 221 ]",F9 B5 B1093 ‑ 8,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-14,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+560,"November 9, 2025 08:10 [ 222 ]",F9 B5 B1069 ‑ 28,"Kennedy , LC ‑ 39A",Starlink : Group 10-51,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+561,"November 11, 2025 03:21 [ 223 ]",F9 B5 B1096 ‑ 3,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-87,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( JRTI )
+562,"November 15, 2025 03:08 [ 224 ]",F9 B5 B1092 ‑ 8,"Kennedy , LC ‑ 39A",Starlink : Group 6-89,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+563,"November 15, 2025 06:44 [ 225 ]",F9 B5 B1078 ‑ 24,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-85,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( JRTI )
+564,"November 17, 2025 05:21 [ 226 ]",F9 B5 B1097 ‑ 3,"Vandenberg , SLC ‑ 4E",Sentinel-6B [ 227 ],"1,440 kg (3,170 lb)",LEO,NASA / NOAA / EUMETSAT / ESA,Success,Success ( LZ ‑ 4 )
+565,"November 19, 2025 00:12 [ 229 ]",F9 B5 B1085 ‑ 12,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-94,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+566,"November 21, 2025 03:39 [ 230 ]",F9 B5 B1080 ‑ 23,"Kennedy , LC ‑ 39A",Starlink : Group 6-78,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( JRTI )
+567,"November 22, 2025 07:53 [ 231 ]",F9 B5 B1090 ‑ 9,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-79,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+568,"November 23, 2025 08:48 [ 232 ]",F9 B5 B1100 ‑ 1,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-30,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+569,"November 28, 2025 18:44 [ 233 ]",F9 B5 B1071 ‑ 30,"Vandenberg , SLC ‑ 4E",Transporter-15 (140 payloads smallsat rideshare) [ 80 ],Unknown [ l ],SSO,Various,Success,Success ( OCISLY )
+570,"December 1, 2025 07:44 [ 234 ]",F9 B5 B1095 ‑ 4,"Kennedy , LC ‑ 39A",Starlink : Group 6-86,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( JRTI )
+571,"December 2, 2025 05:28 [ 235 ]",F9 B5 B1081 ‑ 20,"Vandenberg , SLC ‑ 4E",Starlink : Group 15-10,"~ 15,525 kg (34,227 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+572,"December 2, 2025 22:18 [ 236 ]",F9 B5 B1077 ‑ 25,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-95,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+573,"December 4, 2025 20:42 [ 237 ]",F9 B5 B1097 ‑ 4,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-25,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+574,"December 7, 2025 17:58 [ 238 ]",F9 B5 B1088 ‑ 12,"Vandenberg , SLC ‑ 4E",Starlink : Group 11-15,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+575,"December 8, 2025 22:26 [ 239 ]",F9 B5 B1067 ‑ 32,"Kennedy , LC ‑ 39A",Starlink : Group 6-92,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+576,"December 9, 2025 19:16 [ 240 ]",F9 B5 B1096 ‑ 4,"Cape Canaveral , SLC ‑ 40",NROL-77 [ 241 ] [ 242 ],Unknown,LEO,NRO,Success,Success ( LZ ‑ 2 )
+577,"December 10, 2025 11:40 [ 243 ]",F9 B5 B1082 ‑ 18,"Vandenberg , SLC ‑ 4E",Starlink : Group 15-11,"~ 15,525 kg (34,227 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+578,"December 11, 2025 22:01 [ 244 ]",F9 B5 B1083 ‑ 16,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-90,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( JRTI )
+579,"December 14, 2025 05:49 [ 246 ]",F9 B5 B1093 ‑ 9,"Vandenberg , SLC ‑ 4E",Starlink : Group 15-12,"~ 15,525 kg (34,227 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+580,"December 15, 2025 05:25 [ 247 ]",F9 B5 B1092 ‑ 9,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-82,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+581,"December 17, 2025 13:42 [ 248 ]",F9 B5 B1094 ‑ 6,"Kennedy , LC ‑ 39A",Starlink : Group 6-99,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( JRTI )
+582,"December 17, 2025 15:27 [ 249 ]",F9 B5 B1063 ‑ 30,"Vandenberg , SLC ‑ 4E",Starlink : Group 15-13,"~ 15,525 kg (34,227 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+583,"January 3, 2026 02:09 [ 251 ]",F9 B5 B1081 ‑ 21,"Vandenberg , SLC ‑ 4E",CSG-3,"2,230 kg (4,920 lb)",SSO,ASI,Success,Success ( LZ ‑ 4 )
+584,"January 4, 2026 06:48 [ 252 ]",F9 B5 B1101 ‑ 1,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-88,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( JRTI )
+585,"January 9, 2026 21:41 [ 253 ]",F9 B5 B1069 ‑ 29,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-96,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+586,"January 11, 2026 13:44 [ 254 ]",F9 B5 B1097 ‑ 5,"Vandenberg , SLC ‑ 4E",Twilight ( Pandora and others 39 payloads),325 kg (717 lb) (main satellite),SSO,NASA & Various,Success,Success ( LZ ‑ 4 )
+587,"January 12, 2026 21:08 [ 255 ]",F9 B5 B1078 ‑ 25,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-97,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( JRTI )
+588,"January 14, 2026 18:08 [ 256 ]",F9 B5 B1085 ‑ 13,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-98,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+589,"January 17, 2026 04:39 [ 258 ]",F9 B5 B1100 ‑ 2,"Vandenberg , SLC ‑ 4E",NROL-105 (9 Starshield satellites),Unknown,LEO,NRO,Success,Success ( LZ ‑ 4 )
+590,"January 18, 2026 23:31 [ 259 ]",F9 B5 B1080 ‑ 24,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-100,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+591,"January 22, 2026 05:47 [ 260 ]",F9 B5 B1093 ‑ 10,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-30,"~ 14,375 kg (31,691 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+592,"January 25, 2026 17:30 [ 261 ]",F9 B5 B1097 ‑ 6,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-20,"~ 14,375 kg (31,691 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+593,"January 28, 2026 04:53 [ 263 ]",F9 B5 B1096 ‑ 5,"Cape Canaveral , SLC ‑ 40",GPS III -9,"4,350 kg (9,590 lb)",MEO,USSF,Success,Success ( ASOG )
+594,"January 29, 2026 17:53 [ 264 ]",F9 B5 B1082 ‑ 19,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-19,"~ 14,375 kg (31,691 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+595,"January 30, 2026 07:22 [ 265 ]",F9 B5 B1095 ‑ 5,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-101,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( JRTI )
+596,"February 2, 2026 15:47 [ 266 ]",F9 B5 B1071 ‑ 31,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-32,"~ 14,375 kg (31,691 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+597,"February 7, 2026 20:58 [ 268 ]",F9 B5 B1088 ‑ 13,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-33,"~ 14,375 kg (31,691 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+598,"February 11, 2026 17:11 [ 269 ]",F9 B5 B1100 ‑ 3,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-34,"~ 13,800 kg (30,400 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+599,"February 13, 2026 10:15 [ 270 ]",F9 B5 B1101 ‑ 2,"Cape Canaveral , SLC ‑ 40",Crew-12 ( Crew Dragon C212-5 Freedom ),"~ 13,000 kg (29,000 lb)",LEO ( ISS ),NASA ( CTS ),Success,Success ( LZ ‑ 40 )
+600,"February 15, 2026 01:59 [ 272 ]",F9 B5 B1081 ‑ 22,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-13,"~ 13,800 kg (30,400 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+601,"February 16, 2026 07:59 [ 273 ]",F9 B5 B1090 ‑ 10,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-103,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+602,"February 20, 2026 01:41 [ 274 ]",F9 B5 B1077 ‑ 26,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-36,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( JRTI )
+603,"February 21, 2026 09:04 [ 275 ]",F9 B5 B1063 ‑ 31,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-25,"~ 14,375 kg (31,691 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+604,"February 22, 2026 03:47 [ 276 ]",F9 B5 B1067 ‑ 33,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-104,"~ 16,100 kg (35,500 lb)",LEO,SpaceX,Success,Success ( ASOG )
+605,"February 24, 2026 23:04 [ 277 ]",F9 B5 B1092 ‑ 10,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-110,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( JRTI )
+606,"February 25, 2026 14:17 [ 278 ]",F9 B5 B1093 ‑ 11,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-26,"~ 14,375 kg (31,691 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+607,"February 27, 2026 12:16 [ 279 ]",F9 B5 B1069 ‑ 30,"Cape Canaveral , SLC ‑ 40",Starlink : Group 6-108,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+608,"March 1, 2026 10:10 [ 280 ]",F9 B5 B1082 ‑ 20,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-23,"~ 14,375 kg (31,691 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+609,"March 2, 2026 02:56 [ 281 ]",F9 B5 B1078 ‑ 26,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-41,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( JRTI )
+610,"March 4, 2026 10:52 [ 282 ]",F9 B5 B1080 ‑ 25,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-40,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+611,"March 8, 2026 11:00 [ 283 ]",F9 B5 B1097 ‑ 7,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-18,"~ 14,375 kg (31,691 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+612,"March 10, 2026 04:19 [ 284 ]",F9 B5 B1085 ‑ 14,"Cape Canaveral , SLC ‑ 40",EchoStar XXV,"6,800 kg (15,000 lb)",GTO,EchoStar,Success,Success ( ASOG )
+613,"March 13, 2026 14:57 [ 285 ]",F9 B5 B1071 ‑ 32,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-31,"~ 14,375 kg (31,691 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+614,"March 14, 2026 12:37 [ 286 ]",F9 B5 B1095 ‑ 6,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-48,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( JRTI )
+615,"March 17, 2026 05:19 [ 287 ]",F9 B5 B1088 ‑ 14,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-24,"~ 14,375 kg (31,691 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+616,"March 17, 2026 13:27 [ 288 ]",F9 B5 B1090 ‑ 11,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-46,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+617,"March 19, 2026 14:20 [ 289 ]",F9 B5 B1077 ‑ 27,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-33,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( JRTI )
+618,"March 20, 2026 21:51 [ 290 ]",F9 B5 B1100 ‑ 4,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-15,"~ 14,375 kg (31,691 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+619,"March 22, 2026 14:47 [ 291 ]",F9 B5 B1078 ‑ 27,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-62,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+620,"March 26, 2026 23:03 [ 292 ]",F9 B5 B1081 ‑ 23,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-17,"~ 14,375 kg (31,691 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+621,"March 30, 2026 11:02 [ 293 ]",F9 B5 B1093 ‑ 12,"Vandenberg , SLC ‑ 4E",Transporter-16 (119 payloads smallsat rideshare) [ 80 ],Unknown [ l ],SSO,Various,Success,Success ( OCISLY )
+622,"March 30, 2026 21:15 [ 294 ]",F9 B5 B1067 ‑ 34,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-44,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( JRTI )
+623,"April 2, 2026 11:55",F9 B5 B1085 ‑ 15,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-58,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+624,"April 7, 2026 02:50",F9 B5 B1103 ‑ 1,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-35,"~ 14,375 kg (31,691 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+625,"April 11, 2026 05:04",F9 B5 B1063 ‑ 32,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-21,"~ 14,375 kg (31,691 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+626,"April 11, 2026 11:41 [ 295 ]",F9 B5 B1094 ‑ 7,"Cape Canaveral , SLC ‑ 40",Cygnus NG-24,"5,000 kg (11,000 lb)",LEO (ISS),Northrop Grumman (CRS),Success,Success ( LZ ‑ 40 )
+627,"April 14, 2026 09:33 [ 296 ]",F9 B5 B1080 ‑ 26,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-24,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( JRTI )
+628,"April 15, 2026 04:29 [ 297 ]",F9 B5 B1082 ‑ 21,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-27,"~ 14,375 kg (31,691 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+629,"April 19, 2026 16:03 [ 298 ]",F9 B5 B1097 ‑ 8,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-22,"~ 14,375 kg (31,691 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+630,"April 21, 2026 06:53 [ 299 ]",F9 B5 B1095 ‑ 7,"Cape Canaveral , SLC ‑ 40",GPS III -10,"4,350 kg (9,590 lb)",MEO,USSF,Success,Success ( JRTI )
+631,"April 23, 2026 03:23 [ 300 ]",F9 B5 B1100 ‑ 5,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-14,"~ 13,800 kg (30,400 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+632,"April 26, 2026 14:37 [ 301 ]",F9 B5 B1088 ‑ 15,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-16,"~ 14,375 kg (31,691 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+FH 12,"April 29, 2026 14:13 [ 302 ]",Falcon Heavy B5 B1098 (core),"Kennedy , LC ‑ 39A",ViaSat-3 F3,"6,400 kg (14,100 lb)",GTO,ViaSat,Success,No attempt
+633,"April 30, 2026 02:42 [ 303 ]",F9 B5 B1093 ‑ 13,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-36,"~ 13,800 kg (30,400 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+634,"May 1, 2026 18:06 [ 304 ]",F9 B5 B1069 ‑ 31,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-38,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+635,"May 3, 2026 07:00 [ 305 ]",F9 B5 B1071 ‑ 33,"Vandenberg , SLC ‑ 4E",CAS500 -2 45 Rideshares,"500 kg (1,100 lb) CAS500-2",SSO,Korea Aerospace Industries & Others,Success,Success ( LZ ‑ 4 )
+636,"May 6, 2026 03:59 [ 306 ]",F9 B5 B1081 ‑ 24,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-29,"~ 13,800 kg (30,400 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+637,"May 12, 2026 02:13 [ 307 ]",F9 B5 B1097 ‑ 9,"Vandenberg , SLC ‑ 4E",NROL-172 (22 Starshield satellites),Unknown,LEO,NRO,Success,Success ( OCISLY )
+638,"May 15, 2026 22:05 [ 308 ]",F9 B5 B1096 ‑ 6,"Cape Canaveral , SLC ‑ 40",SpaceX CRS-34 ( Cargo Dragon C209-6 ),"2,948 kg (6,499 lb)",LEO ( ISS ),NASA ( CRS ),Success,Success ( LZ ‑ 40 )
+639,"May 20, 2026 02:46 [ 309 ]",F9 B5 B1103 ‑ 2,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-42,"~ 13,800 kg (30,400 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+640,"May 21, 2026 10:04 [ 310 ]",F9 B5 B1077 ‑ 28,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-31,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+641,"May 25, 2026 11:48 [ 311 ]",F9 B5 B1078 ‑ 28,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-47,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+642,"May 26, 2026 14:50 [ 312 ]",F9 B5 B1100 ‑ 6,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-37,"~ 13,800 kg (30,400 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+643,"May 29, 2026 12:57 [ 313 ]",F9 B5 B1085 ‑ 16,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-53,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+644,"May 30, 2026 15:25 [ 314 ]",F9 B5 B1082 ‑ 22,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-41,"~ 13,800 kg (30,400 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+645,"June 3, 2026 15:40 [ 315 ]",F9 B5 B1088 ‑ 16,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-47,"~ 13,800 kg (30,400 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+646,"June 4, 2026 10:26 [ 316 ]",F9 B5 B1090 ‑ 12,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-43,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+647,"June 7, 2026 04:24 [ 317 ]",F9 B5 B1097 ‑ 10,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-43 + 2 Starshield satellites,"~ 12,075 kg (26,621 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+648,"June 8, 2026 10:13 [ 318 ]",F9 B5 B1067 ‑ 35,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-35,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+649,"June 11, 2026 15:05 [ 319 ]",F9 B5 B1071 ‑ 34,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-44,"~ 13,800 kg (30,400 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+650,"June 12, 2026 12:37 [ 320 ]",F9 B5 B1080 ‑ 27,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-54,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+651,"June 15, 2026 15:34 [ 322 ]",F9 B5 B1093 ‑ 14,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-54,"~ 13,800 kg (30,400 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+652,"June 17, 2026 06:39 [ 323 ]",F9 B5 B1077 ‑ 29,"Cape Canaveral , SLC ‑ 40","BlueBird Block 2 FM3-5 (3 Satellites, BlueBird 8 to 10)","~ 13,500 kg (29,800 lb)",LEO,AST SpaceMobile,Success,Success ( ASOG )
+653,"June 19, 2026 08:50 [ 325 ]",F9 B5 B1103 ‑ 3,"Vandenberg , SLC ‑ 4E",NROL-179 (9 Starshield satellites),Classified,LEO,NRO,Success,Success ( LZ ‑ 4 )
+654,"June 21, 2026 16:39 [ 326 ]",F9 B5 B1063 ‑ 33,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-28,"~ 13,800 kg (30,400 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+655,"June 23, 2026 10:53 [ 327 ]",F9 B5 B1078 ‑ 29,"Cape Canaveral , SLC ‑ 40",SpaceX Starfall,Unknown,LEO,SpaceX,Success,Success ( ASOG )
+656,"June 25, 2026 03:30 [ 328 ]",F9 B5 B1081 ‑ 25,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-45,"~ 13,800 kg (30,400 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+657,"June 28, 2026 16:09 [ 329 ]",F9 B5 B1088 ‑ 17,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-40,"~ 13,800 kg (30,400 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+658,"June 29, 2026 02:25 [ 330 ]",F9 B5 B1085 ‑ 17,"Cape Canaveral , SLC ‑ 40",SXM-11,"7,000 kg (15,000 lb)",GTO,SiriusXM,Success,Success ( ASOG )
+659,"July 2, 2026 02:58 [ 331 ]",F9 B5 B1100 ‑ 7,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-46,"~ 13,800 kg (30,400 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+660,"July 5, 2026 10:50 [ 332 ]",F9 B5 B1090 ‑ 13,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-50,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+661,"July 7, 2026 07:12 [ 334 ]",F9 B5 B1097 ‑ 11,"Vandenberg , SLC ‑ 4E",Transporter-17 (81 payloads smallsat rideshare) [ 80 ],Unknown [ l ],SSO,Various,Success,Success ( OCISLY )
+662,"July 9, 2026 09:25 [ 335 ]",F9 B5 B1067 ‑ 36,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-42,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+663,"July 11, 2026 03:01 [ 336 ]",F9 B5 B1071 ‑ 35,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-48,"~ 13,800 kg (30,400 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+664,"July 14, 2026 01:28 [ 337 ]",F9 B5 B1093 ‑ 15,"Vandenberg , SLC ‑ 4E",Starlink : Group 15-14,"~ 15,525 kg (34,227 lb)",LEO,SpaceX,Success,Success ( OCISLY )
+665,"July 14, 2026 09:10 [ 338 ]",F9 B5 B1080 ‑ 28,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-45,"~ 16,675 kg (36,762 lb)",LEO,SpaceX,Success,Success ( ASOG )
+666,"July 16, 2026 20:32 [ 339 ]",F9 B5 B1103 ‑ 4,"Vandenberg , SLC ‑ 4E",SDA Tranche 1 Transport Layer E (21 satellites),Unknown,Polar LEO,SDA,Success,Success ( OCISLY )
+667,"July 21, 2026 14:49 [ 340 ]",F9 B5 B1082 ‑ 23,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-39,"~ 13,800 kg (30,400 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+668,"July 21, 2026 21:15 [ 341 ]",F9 B5 B1069 ‑ 32,"Cape Canaveral , SLC ‑ 40",Mission Robotic Vehicle (MRV) × 1 [ 342 ] Mission Extension Pod (MEP) × 3,"~ 4,200 kg (9,300 lb)",GTO,Northrop Grumman,Success,No attempt
+669,"July 25, 2026 15:51 [ 344 ]",F9 B5 B1100 ‑ 8,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-51,"~ 13,800 kg (30,400 lb)",SSO,SpaceX,Success,Success ( OCISLY )
+"July 30, 2026 07:09",F9 B5 B1096 ‑ 7,"Cape Canaveral , SLC ‑ 40",NROL-95,LEO,NRO,,,,
+"July 31, 2026 02:00",F9 B5 B1081 ‑ 26,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-52,SSO,SpaceX,,,,
+"August 3, 2026 14:00",F9 B5 B1063 ‑ 34,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-53,SSO,SpaceX,,,,
+"August 5, 2026 07:42 [ 349 ]",F9 B5,"Cape Canaveral , SLC ‑ 40",BlueBird Block 2 #11-13 (3 satellites),LEO,AST SpaceMobile,,,,
+"August 7, 2026 14:00",F9 B5 B1093 ‑ 16,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-38,SSO,SpaceX,,,,
+"August 10, 2026 11:00",F9 B5 B1085 ‑ 18,"Cape Canaveral , SLC ‑ 40",Starlink : Group 10-19,LEO,SpaceX,,,,
+"August 11, 2026 02:00",F9 B5 B1088 ‑ 18,"Vandenberg , SLC ‑ 4E",Starlink : Group 17-49,SSO,SpaceX,,,,
+"August 30, 2026 11:26 [ 350 ]",Falcon Heavy B5,"Kennedy , LC ‑ 39A",Nancy Grace Roman Space Telescope [ 351 ],Sun–Earth L 2,NASA,,,,
+September 2026,F9 B5,"Cape Canaveral , SLC ‑ 40",Crew-13 [ 352 ],LEO ( ISS ),NASA (ISS),,,,
+September 2026 [ 353 ],F9 B5,"Cape Canaveral , SLC ‑ 40","O3b mPOWER 11, 12 & 13",MEO,SES,,,,
+Q3 2026,F9 B5,"Vandenberg , SLC ‑ 4E",SDA Tranche 1 Transport Layer A,Polar LEO,SDA,,,,
+Q3 2026,F9 B5,"Vandenberg , SLC ‑ 4E",SDA Tranche 1 Transport Layer D,Polar LEO,SDA,,,,
+Q3 2026,F9 B5,"Vandenberg , SLC ‑ 4E",SDA Tranche 1 Transport Layer F,Polar LEO,SDA,,,,
+November 2026 [ 354 ],Falcon Heavy B5 B1091 ‑ x (core),"Kennedy , LC ‑ 39A",Griffin Mission 1 [ 355 ],TLI,Astrobotic NASA ( Artemis ),,,,
+Fall 2026 [ 362 ],F9 B5,"Cape Canaveral , SLC ‑ 40",SpaceX CRS-35 [ 363 ],LEO ( ISS ),NASA ( CRS ),,,,
+December 2026,F9 B5,"Vandenberg , SLC ‑ 4E",SDA Tranche 2 Transport layer E [ 241 ] [ 242 ],Polar LEO,SDA,,,,
+Q4 2026,F9 B5,"Cape Canaveral , SLC ‑ 40",CHORUS [ 364 ],LEO,MDA,,,,
+Q4 2026,F9 B5,"Cape Canaveral , SLC ‑ 40",KOMPSAT-7A,SSO,Korea Aerospace Research Institute,,,,
+Q4 2026,F9 B5,TBA,Transporter-18 ( smallsat rideshare) [ 80 ],SSO,Various,,,,
+Q4 2026,F9 B5,TBA,GX-7 (Inmarsat-7 F1),GTO,ViaSat,,,,
+Q4 2026,F9 B5,"Cape Canaveral , SLC ‑ 40",Cygnus NG-25,LEO ( ISS ),NASA ( CRS ),,,,
+2026,F9 B5,"Cape Canaveral , SLC ‑ 40",Globalstar -2R M104–112 (9 satellites),LEO,Globalstar,,,,
+2026,F9 B5,"Cape Canaveral , SLC ‑ 40",Globalstar -2R M113–120 (8 satellites) [ 365 ],LEO,Globalstar,,,,
+2026,F9 B5,TBA (FL),USSF-31 [ 206 ],TBA,USSF,,,,
+2026,F9 B5,"Cape Canaveral , SLC ‑ 40",Astranis Block 3 Mission (5 satellites),GTO,Astranis,,,,
+2026,F9 B5,"Cape Canaveral , SLC ‑ 40",SpaceX CRS-35 [ 363 ],LEO ( ISS ),NASA ( CRS ),,,,
+2026,F9 B5,"Vandenberg , SLC ‑ 4E",SDA Tranche 1 Tracking Layer C,Polar LEO,SDA,,,,
+2026,F9 B5,"Vandenberg , SLC ‑ 4E",SDA Tranche 1 Tracking Layer A,Polar LEO,SDA,,,,
+2026,F9 B5,"Vandenberg , SLC ‑ 4E",SDA Tranche 1 Tracking Layer E,Polar LEO,SDA,,,,
+2026 [ 367 ],F9 B5,"Kennedy , LC ‑ 39A",IM-3 Nova-C lunar lander,TLI,NASA ( CLPS ) Intuitive Machines,,,,
+2026,F9 B5,"Vandenberg , SLC ‑ 4E",SDA Tranche 2 Transport layer A [ 241 ] [ 242 ],Polar LEO,SDA,,,,
+2026,F9 B5,"Vandenberg , SLC ‑ 4E",SDA Tranche 2 Transport layer C [ 241 ] [ 242 ],Polar LEO,SDA,,,,
+2026,F9 B5,"Vandenberg , SLC ‑ 4E",SDA Tranche 2 Transport layer D [ 241 ] [ 242 ],Polar LEO,SDA,,,,
+Late 2026,F9 B5,TBA,Blue Ghost Mission 2 [ 371 ],TLI,NASA (CLPS),,,,
+2026,F9 B5,"Cape Canaveral , SLC ‑ 40",LeoSat × 24 ( LF-04 ),LEO,Amazon ( Amazon Leo ),,,,
+2026,F9 B5,"Cape Canaveral , SLC ‑ 40",LeoSat × 24 ( LF-05 ),LEO,Amazon ( Amazon Leo ),,,,
+2026,F9 B5,"Cape Canaveral , SLC ‑ 40",LeoSat × 24 ( LF-06 ),LEO,Amazon ( Amazon Leo ),,,,
+2026,F9 B5,"Cape Canaveral , SLC ‑ 40",LeoSat × 24 ( LF-07 ),LEO,Amazon ( Amazon Leo ),,,,
+2026,F9 B5,"Cape Canaveral , SLC ‑ 40",LeoSat × 24 ( LF-08 ),LEO,Amazon ( Amazon Leo ),,,,
+2026,F9 B5,"Cape Canaveral , SLC ‑ 40",LeoSat × 24 ( LF-09 ),LEO,Amazon ( Amazon Leo ),,,,
+2026,F9 B5,"Cape Canaveral , SLC ‑ 40",LeoSat × 24 ( LF-10 ),LEO,Amazon ( Amazon Leo ),,,,
+2026,F9 B5,"Cape Canaveral , SLC ‑ 40",LeoSat × 24 ( LF-11 ),LEO,Amazon ( Amazon Leo ),,,,
+2026,F9 B5,"Cape Canaveral , SLC ‑ 40",LeoSat × 24 ( LF-12 ),LEO,Amazon ( Amazon Leo ),,,,
+2026,F9 B5,"Cape Canaveral , SLC ‑ 40",LeoSat × 24 ( LF-13 ),LEO,Amazon ( Amazon Leo ),,,,
+January 2027,F9 B5,"Vandenberg , SLC ‑ 4E",SDA Tranche 2 Transport layer F [ 241 ] [ 242 ],Polar LEO,SDA,,,,
+February 2027,F9 B5,"Vandenberg , SLC ‑ 4E",SDA Tranche 2 Transport layer G [ 241 ] [ 242 ],Polar LEO,SDA,,,,
+March 2027,F9 B5,"Vandenberg , SLC ‑ 4E",SDA Tranche 2 Transport layer H [ 241 ] [ 242 ],Polar LEO,SDA,,,,
+Q1 2027,F9 B5,TBD,Transporter-19 ( smallsat rideshare) [ 80 ],SSO,Various,,,,
+April 2027,F9 B5,"Vandenberg , SLC ‑ 4E",SDA Tranche 2 Transport layer I [ 241 ] [ 242 ],Polar LEO,SDA,,,,
+May 2027,F9 B5,"Vandenberg , SLC ‑ 4E",SDA Tranche 2 Transport layer J [ 241 ] [ 242 ],Polar LEO,SDA,,,,
+Q2 2027,F9 B5,TBD,Transporter-20 ( smallsat rideshare) [ 80 ],SSO,Various,,,,
+August 2027,F9 B5,TBA (FL),COSI [ 372 ],LEO,NASA,,,,
+October 2027 [ 373 ],F9 B5,"Cape Canaveral , SLC ‑ 40",Arabsat 7A [ 374 ] [ 375 ],GTO,Arabsat,,,,
+Q4 2027,F9 B5,TBD,Transporter-21 ( smallsat rideshare) [ 80 ],SSO,Various,,,,
+H2 2027,F9 B5,TBA (FL),GEO-KOMPSAT-3 [ 376 ],GTO,KASA,,,,
+2027,F9 B5,"Cape Canaveral , SLC ‑ 40",Skynet 6 A [ 377 ],GTO,Airbus / UK Ministry of Defence,,,,
+2027 [ 379 ],F9 B5,TBA,VICTUS SURGO [ 380 ],LEO,Impulse Space USSF,,,,
+2027,F9 B5,"Kennedy , LC ‑ 39A",APEX 1.0 [ 381 ],TLI,NASA ( CLPS ) ispace-U.S. Draper,,,,
+2027 [ 382 ],F9 B5,TBA,FOO Fighter (8 payloads) [ 383 ],LEO,SDA,,,,
+2027,F9 B5,TBD,Haven-1 [ 384 ],LEO,Vast,,,,
+2027,F9 B5,TBA (FL),Vast-1 [ 384 ],LEO,Vast,,,,
+2027,F9 B5,TBA (FL),Crew-14 [ 352 ],LEO ( ISS ),NASA (ISS),,,,
+2027 and later (14 flights),F9 B5,TBD,Telesat Lightspeed × 18,LEO,Telesat,,,,
+2027,F9 B5,"Vandenberg , SLC ‑ 4E",TSIS-2 & others,SSO,NASA,,,,
+2027,F9 B5,"Vandenberg , SLC ‑ 4E",NROL-96 [ 386 ],Classified,NRO,,,,
+2027,Falcon Heavy B5,"Kennedy , LC ‑ 39A",NROL-97 [ 386 ],Classified,NRO,,,,
+2027,F9 B5,"Vandenberg , SLC ‑ 4E",NROL-157 [ 386 ],Classified,NRO,,,,
+2027,Falcon Heavy B5,"Kennedy , LC ‑ 39A",USSF-186,TBA,USSF,,,,
+2027,F9 B5,TBA (FL),USSF-234,TBA,USSF,,,,
+2027,Falcon Heavy B5,"Kennedy , LC ‑ 39A",USSF-174,TBA,USSF,,,,
+2027,Falcon Heavy B5,"Kennedy , LC ‑ 39A",USSF-206 ( WGS-12 ),GTO,USSF,,,,
+2027,Falcon Heavy B5,"Kennedy , LC ‑ 39A",USSF-155,TBA,USSF,,,,
+2027,F9 B5,TBA (FL),USSF-149,TBA,USSF,,,,
+2027,Falcon Heavy B5,"Kennedy , LC ‑ 39A",USSF-63,TBA,USSF,,,,
+2027,Falcon Heavy B5,"Kennedy , LC ‑ 39A",NROL-86,TBA,NRO,,,,
+H2 2027 [ 387 ],F9 B5,TBA (FL),Al Yah 4 [ 388 ],GTO,Yahsat,,,,
+2027,F9 B5,"Vandenberg , SLC ‑ 4E",JPSS-4 [ 389 ],SSO,NOAA,,,,
+2027 [ 390 ],F9 B5,TBA (FL),Thaicom-10 [ 391 ],GTO,Thaicom,,,,
+2027,Falcon Heavy B5,"Kennedy , LC ‑ 39A",USSF -75 [ 241 ] [ 242 ],GSO,USSF,,,,
+2027 [ 392 ],F9 B5,TBA,IM-4,TLI,NASA ( CLPS ) Intuitive Machines,,,,
+2027 [ 393 ],Falcon Heavy B5,"Kennedy , LC ‑ 39A",Astrobotic Technology Lunar Lander [ 394 ],TLI,Astrobotic Technology,,,,
+"July 5, 2028 [ 395 ]",Falcon Heavy B5,"Kennedy , LC ‑ 39A",Dragonfly,,NASA ( New Frontiers Program ),,,,
+"October, 2028 [ 399 ]",Falcon Heavy B5,"Kennedy , LC ‑ 39A",ExoMars Rosalind Franklin (rover),Heliocentric,ESA / NASA,,,,
+2028 [ 400 ],F9 B5,TBA (FL),NEO Surveyor [ 401 ],Sun–Earth L 1,NASA,,,,
+H2 2028 [ 387 ],F9 B5,TBA (FL),Al Yah 5 [ 388 ],GTO,Yahsat,,,,
+July 2029 [ 403 ],F9 B5,TBD,"GRACE-C1, C2 [ 404 ]",Polar LEO,NASA / DLR,,,,
