@@ -21,16 +21,16 @@ This repository contains the full pipeline for a data science capstone project f
 
 ## Project Pipeline
 
-The project is organized into a sequential pipeline of scripts:
+Each stage is provided as both a runnable `.py` script **and** a completed, documented Jupyter notebook (`.ipynb`) with markdown explanations. Notebooks for stages 3, 4, 5, 6, and 8 include real, saved execution outputs (tables, charts, printed metrics) generated from `data/dataset_part_2.csv`. Notebooks 1 and 2 contain the real, working collection code but were authored in a sandbox without outbound internet access, so they carry a note instead of live output — see each notebook's execution-note cell. Notebook 7 is a Dash app and is meant to be run as a script, not executed top-to-bottom in a notebook (see its execution-note cell).
 
-1.  **`01_data_collection_api.py`**: Fetches historical launch data from the SpaceX v4 API. *(Requires internet)*
-2.  **`02_data_collection_webscraping.py`**: Scrapes the Falcon 9 launch list from Wikipedia. *(Requires internet)*
-3.  **`03_data_wrangling.py`**: Cleans the data, handles missing values, and engineers features like `LandingOutcome` and `Year`. It produces `data/spacex_clean.csv` for analysis and `data/spacex_features.csv` for modeling.
-4.  **`04_eda_visualization.py`**: Creates and saves static visualizations (scatter plots, bar charts) to the `images/` directory for EDA.
-5.  **`05_eda_sql.py`**: Uses an in-memory SQLite database to perform SQL-based EDA and prints the results.
-6.  **`06_folium_map.py`**: Generates an interactive HTML map (`spacex_map.html`) showing launch sites, success rates, and individual launch outcomes.
-7.  **`07_plotly_dash_app.py`**: Launches a local web server with an interactive Plotly Dash dashboard for dynamic data exploration.
-8.  **`08_predictive_analysis.py`**: Trains, tunes, and evaluates four machine learning models. It saves a model comparison chart and a confusion matrix for the best-performing model.
+1.  **`01_data_collection_api.py` / `.ipynb`**: Fetches historical launch data from the SpaceX v4 API. *(Requires internet to execute)*
+2.  **`02_data_collection_webscraping.py` / `.ipynb`**: Scrapes the Falcon 9 launch list from Wikipedia. *(Requires internet to execute)*
+3.  **`03_data_wrangling.py` / `.ipynb`**: Cleans the data, handles missing values, and engineers features like `LandingOutcome` and `Year`. It produces `data/spacex_clean.csv` for analysis and `data/spacex_features.csv` for modeling.
+4.  **`04_eda_visualization.py` / `.ipynb`**: Creates and saves static visualizations (scatter plots, bar charts) to the `images/` directory for EDA.
+5.  **`05_eda_sql.py` / `.ipynb`**: Uses an in-memory SQLite database to perform SQL-based EDA and prints the results.
+6.  **`06_folium_map.py` / `.ipynb`**: Generates an interactive HTML map (`spacex_map.html`) showing launch sites, success rates, and individual launch outcomes.
+7.  **`07_plotly_dash_app.py` / `.ipynb`**: Launches a local web server with an interactive Plotly Dash dashboard for dynamic data exploration.
+8.  **`08_predictive_analysis.py` / `.ipynb`**: Trains, tunes, and evaluates four machine learning models. It saves a model comparison chart and a confusion matrix for the best-performing model.
 
 > **Note on Data Source:** The primary dataset used for analysis (stages 3-8) is `data/dataset_part_2.csv`. This is a pre-cleaned, 90-row dataset of real Falcon 9 launches provided by the IBM/Coursera Applied Data Science Capstone. It mirrors the data that would be produced by the collection scripts.
 
