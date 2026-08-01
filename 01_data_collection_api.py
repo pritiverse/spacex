@@ -12,7 +12,7 @@ import os
 
 os.makedirs("data", exist_ok=True)
 
-API = "https://api.spacexdata.com/v4"
+API = "https://api.spacexdata.com/v5"
 
 def get_json(endpoint):
     r = requests.get(f"{API}/{endpoint}")
@@ -57,6 +57,7 @@ for launch in launches:
         "payload_mass_kg": payload.get("mass_kg"),
         "orbit": payload.get("orbit"),
         "landing_success": core.get("landing_success"),
+        "Serial": core.get("core"),
         "landing_type": core.get("landing_type"),
         "landpad_id": core.get("landpad"),
         "reused_core": core.get("reused"),

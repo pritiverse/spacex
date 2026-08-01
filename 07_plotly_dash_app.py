@@ -62,7 +62,7 @@ def update_scatter(site, payload_range):
     fig = px.scatter(
         data, x="PayloadMass", y="Class", color="Orbit",
         title="Payload Mass vs Landing Outcome",
-        labels={"class": "Landing Outcome (1=Success, 0=Failure)"},
+        labels={"Class": "Landing Outcome (1=Success, 0=Failure)"},
     )
     return fig
 

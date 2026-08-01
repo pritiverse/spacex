@@ -1,0 +1,12 @@
+beautifulsoup4
+dash
+folium
+jupyter-dash
+matplotlib
+numpy
+pandas
+plotly
+requests
+scikit-learn
+seaborn
+lxml

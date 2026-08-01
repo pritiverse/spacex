@@ -69,7 +69,7 @@ for _, row in df.iterrows():
     folium.CircleMarker(
         location=[row["lat"], row["lon"]], radius=5,
         color=color, fill=True, fill_opacity=0.7,
-        popup=f"{row.get('payload_name', 'Payload')} — {row['LandingOutcome']}",
+        popup=f"Flight {row['FlightNumber']} — {row['LandingOutcome']}",
     ).add_to(cluster)
 
 # Proximity analysis: distance from KSC LC-39A to the Atlantic coastline
